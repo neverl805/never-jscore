@@ -34,4 +34,5 @@ Documentation = "https://github.com/neverl805/never-jscore#readme"
 
 [tool.maturin]
 features = ["pyo3/extension-module"]
+exclude = ["**/*.pyd.old"]
 python-source = "py_mod"
