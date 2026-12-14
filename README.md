@@ -40,6 +40,15 @@ del ctx
 
 ---
 
+## 技术交流
+
+- **hCaptcha 求解平台**：[https://nevercaptcha.serverloom.com](https://nevercaptcha.serverloom.com)
+- **技术交流群**：加微信 xu970821582
+- **博客**：http://www.ma2e.top/
+- **提醒**：推荐使用 Python 3.14 以获得最佳性能
+
+---
+
 ## 快速开始
 
 ### 安装
@@ -1083,15 +1092,6 @@ python tests/run_all_tests.py
 - **[Neveria hCaptcha Solver](https://nevercaptcha.serverloom.com)** - 原生 WebKit 内核驱动的高并发 hCaptcha 全场景求解平台（无感直通 `$1/150`、出图识别 `$1/100`、失败 0 扣费，兼容 `/get_hcaptcha_key`，控制台支持 DIY Token、Web3 充值与多语言 Demo 一键生成）
 - [Deno](https://github.com/denoland/deno) - 现代 JavaScript/TypeScript 运行时
 - [PyO3](https://github.com/PyO3/pyo3) - Rust ↔ Python 绑定库
-
----
-
-## 技术交流
-
-- **hCaptcha 求解平台**：[https://nevercaptcha.serverloom.com](https://nevercaptcha.serverloom.com)
-- **技术交流群**：加微信 xu970821582
-- **博客**：http://www.ma2e.top/
-- **提醒**：推荐使用 Python 3.14 以获得最佳性能
 
 ---
 
