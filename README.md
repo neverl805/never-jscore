@@ -8,6 +8,10 @@
 
 **专为 JavaScript 逆向工程设计** • 完整 Promise/async 支持 • Hook 拦截 • 确定性调试 • 极致性能
 
+> **配套服务推荐**：高并发 **hCaptcha 全场景验证码求解平台（无感 + 出图识别）** 已上线 👉 [https://nevercaptcha.serverloom.com](https://nevercaptcha.serverloom.com)
+> - **透明按次计费**：无感直通 `$1 / 150 次`（`$0.006667/次`）、出图识别 `$1 / 100 次`（`$0.01/次`），求解失败 **0 扣费**
+> - **即开即用**：自助注册与 DIY Sub-Token（可独立限制无感/出图与限额）、USDT 链上充值、内置 Python / Go / Rust / Java / Node.js / PHP / cURL 一键可运行 Demo 生成器
+
 ---
 
 ## 一句话介绍
@@ -1074,8 +1078,9 @@ python tests/run_all_tests.py
 - **Node.js API 对比**：[NODEJS_V25_API_COMPARISON.md](NODEJS_V25_API_COMPARISON.md)
 - **多线程支持**：[UVICORN_WORKERS_EXPLAINED.md](docs/UVICORN_WORKERS_EXPLAINED.md)
 
-### 🔗 相关项目
+### 🔗 相关项目与配套服务
 
+- **[Neveria hCaptcha Solver](https://nevercaptcha.serverloom.com)** - 原生 WebKit 内核驱动的高并发 hCaptcha 全场景求解平台（无感直通 `$1/150`、出图识别 `$1/100`、失败 0 扣费，兼容 `/get_hcaptcha_key`，控制台支持 DIY Token、Web3 充值与多语言 Demo 一键生成）
 - [Deno](https://github.com/denoland/deno) - 现代 JavaScript/TypeScript 运行时
 - [PyO3](https://github.com/PyO3/pyo3) - Rust ↔ Python 绑定库
 
@@ -1083,6 +1088,7 @@ python tests/run_all_tests.py
 
 ## 技术交流
 
+- **hCaptcha 求解平台**：[https://nevercaptcha.serverloom.com](https://nevercaptcha.serverloom.com)
 - **技术交流群**：加微信 xu970821582
 - **博客**：http://www.ma2e.top/
 - **提醒**：推荐使用 Python 3.14 以获得最佳性能
