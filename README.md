@@ -8,9 +8,14 @@
 
 **专为 JavaScript 逆向工程设计** • 完整 Promise/async 支持 • Hook 拦截 • 确定性调试 • 极致性能
 
-> **配套服务推荐**：高并发 **hCaptcha 全场景验证码求解平台（无感 + 出图识别）** 已上线 👉 [https://nevercaptcha.serverloom.com](https://nevercaptcha.serverloom.com)
-> - **透明按次计费**：无感直通 `$1 / 150 次`（`$0.006667/次`）、出图识别 `$1 / 100 次`（`$0.01/次`），求解失败 **0 扣费**
-> - **即开即用**：自助注册与 DIY Sub-Token（可独立限制无感/出图与限额）、USDT 链上充值、内置 Python / Go / Rust / Java / Node.js / PHP / cURL 一键可运行 Demo 生成器
+## 技术交流
+
+- **hCaptcha 求解平台（高并发无感 + 出图识别）**：[https://nevercaptcha.serverloom.com](https://nevercaptcha.serverloom.com)
+  - 无感直通 `$1 / 150 次`（`$0.006667/次`）、出图识别 `$1 / 100 次`（`$0.01/次`），求解失败 **0 扣费**
+  - 自助注册与 DIY Sub-Token（可独立限制无感/出图与限额）、USDT 链上充值，内置 Python / Go / Rust / Java / Node.js / PHP / cURL 一键可运行 Demo 生成器
+- **技术交流群**：加微信 xu970821582
+- **博客**：http://www.ma2e.top/
+- **提醒**：推荐使用 Python 3.14 以获得最佳性能
 
 ---
 
@@ -37,15 +42,6 @@ for data in data_list:
     result = ctx.call("encrypt", [data])  # 快 5000 倍！
 del ctx
 ```
-
----
-
-## 技术交流
-
-- **hCaptcha 求解平台**：[https://nevercaptcha.serverloom.com](https://nevercaptcha.serverloom.com)
-- **技术交流群**：加微信 xu970821582
-- **博客**：http://www.ma2e.top/
-- **提醒**：推荐使用 Python 3.14 以获得最佳性能
 
 ---
 
